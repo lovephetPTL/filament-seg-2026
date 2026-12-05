@@ -1,5 +1,11 @@
 # Solar Filament Segmentation Challenge 2026 - U-Net (ResNet34) with overlap inference
 
+## Final result and report
+
+First-time Kaggle entry. Final private score: 0.31 for both selected files (public: 0.33 for Model B, 0.32 for Model A); rank 961 on the final leaderboard. The 4-page technical report submitted to the organisers is in [`report/`](report/kaggle_report_fi_segm_2026__lovephet.pdf). The report was written before the final results were known; the numbers above are the final ones.
+
+**AI assistance.** This work was done in close collaboration with several AI assistants. The author is a beginner who does not write code. The assistants proposed ideas and approaches, wrote the code and helped analyse results and draft the report. The author asked questions, suggested directions, pasted and ran every piece of code step by step on Google Colab, checked the printed outputs, compared the assistants' suggestions with each other, and decided what to keep or drop.
+
 Solution to the Kaggle *Solar Filament Segmentation Challenge 2026* (MAGFiLO, GONG H-alpha, 2048 x 2048 images).
 Instance masks are obtained from a binary U-Net prediction, tiled and blended with overlapping windows,
 then split into filaments with connected components.
